@@ -10,7 +10,7 @@ return {
       border = 'rounded',
     }
 
-    vim.keymap.set('n', '<C-o>', '<Cmd>Lf<CR>')
+    vim.keymap.set('n', '<M-o>', '<Cmd>Lf<CR>')
 
     vim.api.nvim_create_autocmd('User', {
       pattern = 'LfTermEnter',
