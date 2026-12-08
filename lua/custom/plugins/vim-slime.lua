@@ -23,7 +23,7 @@ return {
     ]]
   end,
   config = function()
-    vim.keymap.set({ 'n', 'i' }, '<m-l>', function()
+    vim.keymap.set({ 'n', 'i' }, '<m-m>', function()
       vim.cmd [[call slime#send_cell()]]
     end, { desc = 'Send code to ipython terminal' })
   end,
